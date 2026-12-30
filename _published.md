@@ -4,3 +4,4 @@ Never repeat a topic in this list. One line per video, newest at the bottom.
 | date | topic | style | title | YouTube link |
 |---|---|---|---|---|
 | 2026-12-29 | Two Earths colliding (Marvel incursion physics, how the Moon formed) | Found Footage 3D | What an Incursion Would ACTUALLY Do to Earth | https://www.youtube.com/watch?v=4r2V0S5Cvos |
+| 2026-12-30 | What if Earth had rings like Saturn (and the 466-million-year-old Ordovician ring theory) | Found Footage 3D | What If Earth Had Rings Like Saturn? | https://www.youtube.com/watch?v=K9RlOxAa2C0 |
